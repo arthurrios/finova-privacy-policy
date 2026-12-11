@@ -23,5 +23,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://nituva.com/privacy",
+      "permanent": true
+    }
   ]
 }
